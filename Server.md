@@ -1,6 +1,6 @@
 The Server has been entirely constructed in C and communicate with the AI client and the GUI client
 ***
-## SERVER'S COMMAND
+## SERVER
 ***
 ### Descriptions
 The server is composed of two principles parts the GUI command part and the AI command part.
