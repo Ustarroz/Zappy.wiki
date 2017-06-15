@@ -24,7 +24,7 @@ typedef struct s_command
 ### Network
 The communication between the different parts is possible with the sockets implementations. Its implementation is pretty safe and can be used without any problems, we recommend you to read the RFC's command before any use.
 
-The server has use of a circular buffer for dealing with the multiples commands safely it is defined in the structure bellow.
+The server has use of a circular buffer for dealing with the multiples commands safely, it is defined in the structure bellow.
 
 ```c
 struct                  s_circular                                              
